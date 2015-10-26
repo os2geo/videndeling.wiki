@@ -1,0 +1,3 @@
+Welcome to the videndeling wiki!
+
+Dette er en test....
