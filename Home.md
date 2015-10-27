@@ -1,7 +1,7 @@
 ## Herunder listes projekter m.m. som du ønsker at dele. 
 **Tilføj nye indlæg øverst**
 ___
-*Metadata i Semantic Media Wiki
+* Metadata i Semantic Media Wiki
 
 * Tværkommunalt projekt omkring erhvervsdata kaldet RH29. [Læs mere her](https://github.com/regiongis/regionaldata/wiki)
 
