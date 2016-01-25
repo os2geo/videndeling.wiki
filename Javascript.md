@@ -2,5 +2,6 @@ Her kan I se forskellige Javascript projekter i kommunerne.
 
 (Mobil App)[]
 
-()[]
+[Turistkort](https://github.com/baffioso/baffioso.github.io/tree/master/touristmap). Data hentes fra OSM og vises på kort. Hvis der angivet billede, url eller note i OSM, kommer disse med i popup.
+
 [DAWA til Leaflet-control-geocoder](https://github.com/kjoller/leaflet-control-geocoder-dawa)
